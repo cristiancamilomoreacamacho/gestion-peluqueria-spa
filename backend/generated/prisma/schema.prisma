@@ -1,0 +1,11 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ... aquí van todos los "model" (CategoriaServicio, Servicio, Estilista, etc.)
+// Pega el bloque largo que te pasé en el mensaje anterior aquí.
